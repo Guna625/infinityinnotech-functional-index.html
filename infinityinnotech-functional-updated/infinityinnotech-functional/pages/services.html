@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - Infinityinnotech</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../css/index.css">  
+  <link rel="stylesheet" href="../css/services.css">
+</head>
+<body>
+
+<!-- Top bar -->
+  <div class="topbar" id="top">
+    <div class="container">
+      <span>Welcome to Infinityinnotech – Your Trusted Network &amp; Electronics Partner in Bhutan</span>
+      <div class="badges">
+        <span><i class="fa-solid fa-network-wired"></i> Minimum MOQ Basis</span>
+        <span><i class="fa-solid fa-circle-check"></i> Original Products</span>
+        <span><i class="fa-solid fa-clock-rotate-left"></i> Reliable Service</span>
+        <span><i class="fa-solid fa-truck"></i> Nationwide Delivery</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="main">
+    <div class="container">
+      <div class="logo">
+        <span class="logo-mark"><i class="fa-solid fa-infinity"></i></span>
+        <div class="logo-text">
+          <h1>Infinity<span>innotech</span></h1>
+          <p>A Branch Unit of Infinityinovationsystem</p>
+        </div>
+      </div>
+
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search for products, categories, brands...">
+        <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+
+      <div class="header-actions">
+        <div class="item" id="loginBtn">
+          <i class="fa-regular fa-user"></i>
+          <span class="label">Login<br><small>Register</small></span>
+        </div>
+        <div class="item" id="quoteBtn">
+          <i class="fa-regular fa-file-lines"></i>
+          <span class="label">My<br><small id="quoteCount">Quote (0)</small></span>
+        </div>
+        <div class="item cart-badge" id="cartBtn">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="count" id="cartCount">0</span>
+          <span class="label" style="margin-left:2px;">Cart</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- No-results message for search -->
+  <div id="searchNotice" style="display:none;background:#fff8e1;color:#8a6d00;text-align:center;padding:10px;font-size:13px;"></div>
+
+  <!-- Nav -->
+<nav class="mainnav">
+  <div class="container">
+    <div class="all-cat" id="allCatBtn"><i class="fa-solid fa-bars"></i> All Categories</div>
+    <button id="mobileNavToggle" class="mobile-nav-toggle"><i class="fa-solid fa-bars"></i></button>
+
+    <ul class="nav-links" id="navLinks">
+      <li>
+        <a href="../index.html" class="nav-link">Home</a>
+      </li>
+
+      <li class="has-dropdown">
+        <a href="../index.html#categories" class="nav-link">
+          Products <i class="fa-solid fa-chevron-down" style="font-size:10px;"></i>
+        </a>
+        <ul class="dropdown">
+          <li><a href="../index.html#categories">Networking</a></li>
+          <li><a href="../index.html#categories">Surveillance</a></li>
+          <li><a href="../index.html#categories">IT Infrastructure</a></li>
+        </ul>
+      </li>
+
+      <li class="has-dropdown">
+        <a href="../index.html#services" class="nav-link">
+          Solutions <i class="fa-solid fa-chevron-down" style="font-size:10px;"></i>
+        </a>
+        <ul class="dropdown">
+          <li><a href="../index.html#services">Enterprise Networking</a></li>
+          <li><a href="../index.html#services">Surveillance Solutions</a></li>
+        </ul>
+      </li>
+
+      <li class="has-dropdown">
+        <a href="./services.html" class="nav-link active">
+          Services <i class="fa-solid fa-chevron-down" style="font-size:10px;"></i>
+        </a>
+        <ul class="dropdown">
+          <li><a href="./services-subpages/sales_supply.html">Sales &amp; Supply</a></li>
+          <li><a href="./services-subpages/installation.html">Installation</a></li>
+          <li><a href="./services-subpages/amc_services.html">AMC Services</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a href="../index.html#why" class="nav-link">AMC</a>
+      </li>
+
+      <li>
+        <a href="../index.html#about" class="nav-link">About Us</a>
+      </li>
+
+      <li>
+        <a href="#contact" class="nav-link">Contact Us</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+<main>
+  <section class="services-page-hero">
+    <div class="container">
+      <span class="eyebrow">Infinityinnotech Services</span>
+      <h2>Reliable technology support from supply to maintenance</h2>
+      <p>
+        We help businesses, offices, institutions, and homes choose, install, and maintain
+        networking, surveillance, IT infrastructure, IoT, and electronic solutions across Bhutan.
+      </p>
+      <div class="hero-actions">
+        <a href="#service-details" class="btn-primary">View Services</a>
+        <a href="#contact" class="btn-secondary" id="btn-request">Request Support</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-overview">
+    <div class="container">
+      <div class="section-title">
+        <h3>OUR <span>SERVICES</span></h3>
+        <div class="underline"></div>
+      </div>
+
+      <div class="overview-grid">
+        <a class="overview-card" href="#sales-supply">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <h4>Sales &amp; Supply</h4>
+          <p>Original networking, IT, surveillance, IoT, and electronic products supplied based on customer requirements.</p>
+        </a>
+
+        <a class="overview-card" href="#installation">
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+          <h4>Installation</h4>
+          <p>Professional setup for devices, cabling, network equipment, CCTV systems, and infrastructure solutions.</p>
+        </a>
+
+        <a class="overview-card" href="#amc-services">
+          <i class="fa-solid fa-shield-halved"></i>
+          <h4>AMC Services</h4>
+          <p>Annual maintenance support to keep systems secure, connected, and running with fewer interruptions.</p>
+        </a>
+
+        <a class="overview-card" href="#network-solutions">
+          <i class="fa-solid fa-diagram-project"></i>
+          <h4>Network Solutions</h4>
+          <p>Planning and deployment for office networks, Wi-Fi coverage, access points, switches, routers, and firewalls.</p>
+        </a>
+
+        <a class="overview-card" href="#support">
+          <i class="fa-solid fa-headset"></i>
+          <h4>Support</h4>
+          <p>After-sales assistance, troubleshooting, product guidance, and service coordination when customers need help.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-details" id="service-details">
+    <div class="container">
+
+      <article class="detail-block" id="sales-supply">
+        <div class="detail-icon">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+        <div>
+          <h3>Sales &amp; Supply</h3>
+          <p>
+            We source and supply genuine products for networking, surveillance, IT infrastructure,
+            IoT, and modern electronics. Customers can request products based on business needs,
+            office setup, or project requirements.
+          </p>
+          <ul>
+            <li>Routers, switches, access points, firewalls, and VPN equipment</li>
+            <li>CCTV, dash cam, IPTV, POS, projectors, and touch screen equipment</li>
+            <li>Product guidance for small offices, institutions, and enterprise use</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="detail-block" id="installation">
+        <div class="detail-icon">
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+        </div>
+        <div>
+          <h3>Installation</h3>
+          <p>
+            Our installation service helps customers move from purchase to working setup.
+            We focus on clean deployment, proper configuration, and practical solutions that
+            match the site conditions.
+          </p>
+          <ul>
+            <li>Network device setup and configuration</li>
+            <li>CCTV and surveillance equipment installation</li>
+            <li>Structured cabling, device placement, and system testing</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="detail-block" id="amc-services">
+        <div class="detail-icon">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
+        <div>
+          <h3>AMC Services</h3>
+          <p>
+            Annual Maintenance Contracts help customers reduce downtime and keep important
+            technology systems working smoothly. This is ideal for offices and organizations
+            that depend on stable connectivity and reliable equipment.
+          </p>
+          <ul>
+            <li>Scheduled maintenance and health checks</li>
+            <li>Troubleshooting for network and surveillance systems</li>
+            <li>Support planning for long-term system reliability</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="detail-block" id="network-solutions">
+        <div class="detail-icon">
+          <i class="fa-solid fa-diagram-project"></i>
+        </div>
+        <div>
+          <h3>Network Solutions</h3>
+          <p>
+            We help design and implement practical network solutions for offices, retail locations,
+            institutions, and business environments. The goal is stable connectivity, secure access,
+            and coverage that fits the space.
+          </p>
+          <ul>
+            <li>Wi-Fi, mesh, long-range Wi-Fi, and access point planning</li>
+            <li>Switching, routing, firewall, and VPN configuration</li>
+            <li>Scalable solutions for future device and user growth</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="detail-block" id="support">
+        <div class="detail-icon">
+          <i class="fa-solid fa-headset"></i>
+        </div>
+        <div>
+          <h3>Support</h3>
+          <p>
+            Our support service gives customers a dependable point of contact after purchase or
+            installation. We help with product questions, technical issues, and the next steps
+            when a system needs attention.
+          </p>
+          <ul>
+            <li>After-sales assistance and product guidance</li>
+            <li>Issue diagnosis and service coordination</li>
+            <li>Help choosing upgrades or replacements when required</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="process">
+  <div class="container">
+    <div class="section-title">
+      <h3>HOW WE <span>WORK</span></h3>
+      <div class="underline"></div>
+    </div>
+
+    <div class="process-timeline">
+      <div class="process-step">
+        <div class="process-number">01</div>
+        <div class="process-content">
+          <h4>Understand</h4>
+          <p>We review your requirement, location, budget, and the type of system you need.</p>
+        </div>
+      </div>
+
+      <div class="process-step">
+        <div class="process-number">02</div>
+        <div class="process-content">
+          <h4>Recommend</h4>
+          <p>We suggest suitable products, service options, and a practical setup plan.</p>
+        </div>
+      </div>
+
+      <div class="process-step">
+        <div class="process-number">03</div>
+        <div class="process-content">
+          <h4>Deliver</h4>
+          <p>We supply, install, configure, or coordinate the service based on the requirement.</p>
+        </div>
+      </div>
+
+      <div class="process-step">
+        <div class="process-number">04</div>
+        <div class="process-content">
+          <h4>Support</h4>
+          <p>We provide after-sales assistance and maintenance options for long-term reliability.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="service-cta">
+  <div class="container">
+    <div class="cta-box">
+      <div>
+        <h3>Need help choosing the right solution?</h3>
+        <p>
+          Tell us what you want to set up, upgrade, or maintain. We will help you choose
+          the right product or service path.
+        </p>
+      </div>
+
+      <a class="service-btn service-btn-primary" href="#contact">Contact Infinityinnotech</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- paste your existing footer here -->
+ <!-- Footer -->
+  <footer id="about">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>ABOUT US</h4>
+          <p>Infinityinnotech is a trusted technology partner in Bhutan, offering a wide range of networking, IT infrastructure, surveillance, IoT, and electronic products online.</p>
+          <p>We provide sales, installation, and AMC services to ensure your business stays connected and secure.</p>
+        </div>
+        <div id="contact">
+          <h4>CONTACT US</h4>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-location-dot"></i> 5th Floor, Black Sheep Building, Norzin Lam, Thimphu Main Town.</li>
+            <li><i class="fa-solid fa-envelope"></i> infinityinnovation.bhutan@gmail.com</li>
+            <li><i class="fa-solid fa-phone"></i> 1611 2222 / 77377309</li>
+            <li><i class="fa-solid fa-clock"></i> Mon - Sat : 9:00 AM - 6:00 PM (Sunday Closed)</li>
+          </ul>
+        </div>
+        <div>
+          <h4>QUICK LINKS</h4>
+          <ul class="quick-links">
+            <li><a href="#top" class="nav-link" data-target="top"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="../index.html#categories" class="nav-link" data-target="categories"><i class="fa-solid fa-chevron-right"></i> Products</a></li>
+            <li><a href="../index.html#services" class="nav-link" data-target="services"><i class="fa-solid fa-chevron-right"></i> Solutions</a></li>
+            <li><a href="./services.html" class="nav-link" data-target="services"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+            <li><a href="#why" class="nav-link" data-target="why"><i class="fa-solid fa-chevron-right"></i> AMC</a></li>
+            <li><a href="#about" class="nav-link" data-target="about"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+            <li><a href="#contact" class="nav-link" data-target="contact"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>FOLLOW US</h4>
+          <div class="socials">
+            <a class="fb" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="ig" href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a class="wa" href="#"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+          <h4>STAY UPDATED</h4>
+          <p>Subscribe to get the latest updates, offers and new product alerts.</p>
+          <form class="subscribe" id="subscribeForm">
+            <input type="email" id="subscribeEmail" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+          </form>
+          <p id="subscribeMsg" style="display:none;font-size:12px;margin-top:8px;"></p>
+        </div>
+      </div>
+    </div>
+    <div class="bottom-bar">
+      <div class="container">
+        <span>© 2025 Infinityinnotech. All Rights Reserved.</span>
+        <span>A Branch Unit of Infinityinovationsystem</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Toast notification ===== -->
+  <div id="toast" class="toast"></div>
+
+  <!-- ===== Login / Register modal ===== -->
+  <div id="loginModal" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal">&times;</button>
+      <div class="modal-tabs">
+        <button class="tab-btn active" data-tab="login">Login</button>
+        <button class="tab-btn" data-tab="register">Register</button>
+      </div>
+      <form id="loginForm" class="modal-form">
+        <label>Email</label>
+        <input type="email" required placeholder="you@example.com">
+        <label>Password</label>
+        <input type="password" required placeholder="••••••••">
+        <button type="submit" class="modal-submit">Login</button>
+      </form>
+      <form id="registerForm" class="modal-form" style="display:none;">
+        <label>Full Name</label>
+        <input type="text" required placeholder="Your name">
+        <label>Email</label>
+        <input type="email" required placeholder="you@example.com">
+        <label>Password</label>
+        <input type="password" required placeholder="Create a password">
+        <button type="submit" class="modal-submit">Create Account</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== My Quote drawer ===== -->
+  <div id="quoteDrawer" class="drawer">
+    <div class="drawer-header">
+      <h4>My Quote List</h4>
+      <button id="closeQuote">&times;</button>
+    </div>
+    <ul id="quoteList" class="drawer-list"></ul>
+    <div class="drawer-footer">
+      <button id="clearQuote" class="btn-secondary">Clear All</button>
+      <button id="submitQuote" class="btn-primary">Request Quote</button>
+    </div>
+  </div>
+  <div id="drawerOverlay" class="drawer-overlay"></div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

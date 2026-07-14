@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales &amp; Supply - Infinityinnotech</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../../css/index.css">
+  <link rel="stylesheet" href="../../css/services.css">
+  <link rel="stylesheet" href="../../css/services-subpages.css">
+</head>
+<body>
+  <div class="topbar" id="top">
+    <div class="container">
+      <span>Welcome to Infinityinnotech - Your Trusted Network &amp; Electronics Partner in Bhutan</span>
+      <div class="badges">
+        <span><i class="fa-solid fa-network-wired"></i> Minimum MOQ Basis</span>
+        <span><i class="fa-solid fa-circle-check"></i> Original Products</span>
+        <span><i class="fa-solid fa-clock-rotate-left"></i> Reliable Service</span>
+        <span><i class="fa-solid fa-truck"></i> Nationwide Delivery</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="main">
+    <div class="container">
+      <a class="logo" href="../../index.html">
+        <span class="logo-mark"><i class="fa-solid fa-infinity"></i></span>
+        <div class="logo-text">
+          <h1>Infinity<span>innotech</span></h1>
+          <p>A Branch Unit of Infinityinovationsystem</p>
+        </div>
+      </a>
+
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search for products, categories, brands...">
+        <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+
+      <div class="header-actions">
+        <div class="item" id="loginBtn">
+          <i class="fa-regular fa-user"></i>
+          <span class="label">Login<br><small>Register</small></span>
+        </div>
+        <div class="item" id="quoteBtn">
+          <i class="fa-regular fa-file-lines"></i>
+          <span class="label">My<br><small id="quoteCount">Quote (0)</small></span>
+        </div>
+        <div class="item cart-badge" id="cartBtn">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="count" id="cartCount">0</span>
+          <span class="label" style="margin-left:2px;">Cart</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="searchNotice" style="display:none;background:#fff8e1;color:#8a6d00;text-align:center;padding:10px;font-size:13px;"></div>
+
+  <nav class="mainnav">
+    <div class="container">
+      <div class="all-cat" id="allCatBtn"><i class="fa-solid fa-bars"></i> All Categories</div>
+      <button id="mobileNavToggle" class="mobile-nav-toggle"><i class="fa-solid fa-bars"></i></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../../index.html" class="nav-link">Home</a></li>
+        <li class="has-dropdown">
+          <a href="../../index.html#categories" class="nav-link">Products <i class="fa-solid fa-chevron-down" style="font-size:10px;"></i></a>
+          <ul class="dropdown">
+            <li><a href="../../index.html#categories">Networking</a></li>
+            <li><a href="../../index.html#categories">Surveillance</a></li>
+            <li><a href="../../index.html#categories">IT Infrastructure</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="../../index.html#services" class="nav-link">Solutions <i class="fa-solid fa-chevron-down" style="font-size:10px;"></i></a>
+          <ul class="dropdown">
+            <li><a href="../../index.html#services">Enterprise Networking</a></li>
+            <li><a href="../../index.html#services">Surveillance Solutions</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="../services.html" class="nav-link active">Services <i class="fa-solid fa-chevron-down" style="font-size:10px;"></i></a>
+          <ul class="dropdown">
+            <li><a href="./sales_supply.html">Sales &amp; Supply</a></li>
+            <li><a href="./installation.html">Installation</a></li>
+            <li><a href="./amc_services.html">AMC Services</a></li>
+          </ul>
+        </li>
+        <li><a href="../../index.html#why" class="nav-link">AMC</a></li>
+        <li><a href="../../index.html#about" class="nav-link">About Us</a></li>
+        <li><a href="#contact" class="nav-link">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div id="allCatPanel" class="all-cat-panel">
+    <div class="container">
+      <div class="all-cat-panel-inner" id="allCatList"></div>
+    </div>
+  </div>
+  <main>
+    <section class="service-sub-hero">
+      <div class="container">
+        <span class="eyebrow">Infinityinnotech Services</span>
+        <h2>Sales &amp; Supply</h2>
+        <p>Genuine networking, surveillance, IT infrastructure, IoT, and electronic products supplied according to your business or project requirements.</p>
+      </div>
+    </section>
+
+    <section class="service-sub-content">
+      <div class="container">
+        <div class="service-sub-layout">
+          <div class="service-main">
+            <span class="service-kicker"><i class="fa-solid fa-cart-shopping"></i> Product sourcing</span>
+            <h3>Reliable Product Sourcing for Your Technology Needs</h3>
+            <p>Infinityinnotech helps customers choose and source original technology products for offices, institutions, businesses, and home setups. We focus on practical product recommendations based on your requirement, budget, and installation needs.</p>
+
+            <h4>What We Supply</h4>
+            <ul class="service-check-list">
+              <li>Routers, switches, access points, firewalls, and VPN devices</li>
+              <li>CCTV systems, dash cams, IPTV, POS terminals, and projectors</li>
+              <li>Servers, mini data center equipment, and IT infrastructure products</li>
+              <li>IoT equipment, touch screen devices, and electronic gadgets</li>
+            </ul>
+
+            <h4>Best For</h4>
+            <p>Offices, retail shops, schools, institutions, hotels, homes, and businesses that need trusted technology products with proper guidance.</p>
+
+            <div class="service-highlight">
+              <strong>Why it matters:</strong>
+              <span>Choosing the right product early reduces replacement costs, compatibility issues, and setup delays.</span>
+            </div>
+          </div>
+
+          <aside class="service-sidebar">
+            <h4>Other Services</h4>
+            <a href="./sales_supply.html" class="active">Sales &amp; Supply</a>
+            <a href="./installation.html">Installation</a>
+            <a href="./amc_services.html">AMC Services</a>
+            <a href="../services.html">All Services</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-cta">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h3>Need help choosing the right product?</h3>
+            <p>Tell us what you want to set up and we will help you choose a suitable product path.</p>
+          </div>
+          <a class="service-btn service-btn-primary" href="#contact">Request Quote</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>ABOUT US</h4>
+          <p>Infinityinnotech is a trusted technology partner in Bhutan, offering a wide range of networking, IT infrastructure, surveillance, IoT, and electronic products online.</p>
+          <p>We provide sales, installation, and AMC services to ensure your business stays connected and secure.</p>
+        </div>
+        <div id="contact">
+          <h4>CONTACT US</h4>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-location-dot"></i> 5th Floor, Black Sheep Building, Norzin Lam, Thimphu Main Town.</li>
+            <li><i class="fa-solid fa-envelope"></i> infinityinnovation.bhutan@gmail.com</li>
+            <li><i class="fa-solid fa-phone"></i> 1611 2222 / 77377309</li>
+            <li><i class="fa-solid fa-clock"></i> Mon - Sat : 9:00 AM - 6:00 PM (Sunday Closed)</li>
+          </ul>
+        </div>
+        <div>
+          <h4>QUICK LINKS</h4>
+          <ul class="quick-links">
+            <li><a href="../../index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="../../index.html#categories"><i class="fa-solid fa-chevron-right"></i> Products</a></li>
+            <li><a href="../../index.html#services"><i class="fa-solid fa-chevron-right"></i> Solutions</a></li>
+            <li><a href="../services.html"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+            <li><a href="../../index.html#why"><i class="fa-solid fa-chevron-right"></i> AMC</a></li>
+            <li><a href="../../index.html#about"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+            <li><a href="#contact"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>FOLLOW US</h4>
+          <div class="socials">
+            <a class="fb" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="ig" href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a class="wa" href="#"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+          <h4>STAY UPDATED</h4>
+          <p>Subscribe to get the latest updates, offers and new product alerts.</p>
+          <form class="subscribe" id="subscribeForm">
+            <input type="email" id="subscribeEmail" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+          </form>
+          <p id="subscribeMsg" style="display:none;font-size:12px;margin-top:8px;"></p>
+        </div>
+      </div>
+    </div>
+    <div class="bottom-bar">
+      <div class="container">
+        <span>&copy; 2026 Infinityinnotech. All Rights Reserved.</span>
+        <span>A Branch Unit of Infinityinovationsystem</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <div id="loginModal" class="modal-overlay"></div>
+  <div id="quoteDrawer" class="drawer"></div>
+  <div id="drawerOverlay" class="drawer-overlay"></div>
+  <script src="../../js/main.js"></script>
+</body>
+</html>
